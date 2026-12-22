@@ -66,7 +66,7 @@ Ensure [Docker](https://docs.docker.com/get-docker/) is running on your machine.
 
 ### 1. Clone & Enter the Repository
 ```bash
-git clone https://github.com/YalavarthiJaswanth/api-security-testing-monitoring-platform.git
+git clone https://github.com/chittapramodh05/api-security-testing-monitoring-platform.git
 cd api-security-testing-monitoring-platform
 ```
 

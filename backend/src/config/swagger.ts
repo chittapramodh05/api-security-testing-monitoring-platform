@@ -15,7 +15,7 @@ Features:
 - Isolated Vulnerable Lab & attack simulation environment`,
     contact: {
       name: 'API Sentinel Security Team',
-      url: 'https://github.com/YalavarthiJaswanth/api-security-testing-monitoring-platform'
+      url: 'https://github.com/chittapramodh05/api-security-testing-monitoring-platform'
     },
     license: {
       name: 'MIT'

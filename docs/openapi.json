@@ -6,7 +6,7 @@
     "description": "Enterprise-grade API Security Testing & Continuous Monitoring Platform.\n    \nFeatures:\n- Automated OWASP API Security Top 10 (2023) vulnerability scanning\n- Continuous latency & uptime health monitoring with alert thresholds\n- Cryptographic credential management (AES-256-GCM)\n- SSRF-protected interactive API testing proxy\n- Webhook alert notifications with HMAC-SHA256 signatures\n- Dynamic Postman collection exports & OpenAPI 3.0 spec import/export\n- Isolated Vulnerable Lab & attack simulation environment",
     "contact": {
       "name": "API Sentinel Security Team",
-      "url": "https://github.com/YalavarthiJaswanth/api-security-testing-monitoring-platform"
+      "url": "https://github.com/chittapramodh05/api-security-testing-monitoring-platform"
     },
     "license": {
       "name": "MIT"
